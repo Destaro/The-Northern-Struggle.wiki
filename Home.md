@@ -11,3 +11,6 @@ _TNS_ can be downloaded from either GitHub or from Mod DB. The difference betwee
 
 Once you have downloaded the ZIP, extract the contents to the mod folder in your Victoria 2 file directory. You should end up with a folder named "struggle" and a struggle.mod document.
 
+# Mod Discord
+To join the Discord server, click [here](https://discord.gg/6ryq2DUt6n).
+
