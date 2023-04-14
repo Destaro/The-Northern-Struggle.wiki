@@ -8,4 +8,8 @@ Kublai Khan's first invasion of Japan was a success, leading to Yuan domination 
 ## Korea
 Korean commerce and naval power would increase during the Age of Commerce. Korean involvement in the Philippines would develop over the centuries. After Japan had discovered Australia, Korea would also send expeditions. A few colonies would be established in Australia, which would be given independence as Korea turned to isolationism.
 
+# Oceania
+## Nankaigan (南海岸)
+Several colonies along Australia's eastern seaboard were established by people from Japan. Upon independence, they organised into a federation. 
+
  
