@@ -14,7 +14,7 @@ The Celtic colony of **Afallon** [Avalon] was officially established in 1657 to 
 
 # Asia
 ## Japan
-Kublai Khan's first invasion of Japan was a success, leading to Yuan domination of Japan and the end of the Kamakura shogunate. The country was reorganised into a more-centralised, semi-autonomous vassal, with the Emperor of Japan having to use the title "King of Japan". The coast of the Russian Far East and Alaska were colonised Japan, as was the east coast of Australia. 
+~~Kublai Khan's first invasion of Japan was a success, leading to Yuan domination of Japan and the end of the Kamakura shogunate. The country was reorganised into a more-centralised, semi-autonomous vassal, with the Emperor of Japan having to use the title "King of Japan".~~ The coast of the Russian Far East and Alaska were colonised Japan, as was part of [the Philippines]. 
 
 ## Korea
 Korean commerce and naval power would increase during the Age of Commerce. Korean involvement in the Philippines would develop over the centuries. After Japan had discovered Australia, Korea would also send expeditions. A few colonies would be established in Australia, which would be given independence as Korea turned to isolationism.
