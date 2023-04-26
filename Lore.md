@@ -20,6 +20,6 @@ Kublai Khan's first invasion of Japan was a success, leading to Yuan domination 
 Korean commerce and naval power would increase during the Age of Commerce. Korean involvement in the Philippines would develop over the centuries. After Japan had discovered Australia, Korea would also send expeditions. A few colonies would be established in Australia, which would be given independence as Korea turned to isolationism.
 
 # Oceania
-## Nankaigan (南海岸)
-Several colonies along Australia's eastern seaboard were established by Japan. In 1836, there is growing resentment of Japan. 
- 
+Out of the Japanese and Korean Christians leaving Japan, some ended up establishing settlements around Australia. Over time, these settlements grew. The continent is currently divided between these exiled peoples. The idea of one country spanning the whole continent is not currently popular, but it may be necessary to protect the people against foreign countries.
+
+To the east of Australia, a Māori kingdom controls the islands of Aotearoa and Te Waipounamu [North and South Island]. The Māori language is written in Hangul. The kingdom is on the path to modernisation. Will it survive and become a prosperous country?
