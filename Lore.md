@@ -12,14 +12,7 @@ Norse rule was loose, to the point where it only consisted of demands of tribute
 
 The Celtic colony of **Afallon** [Avalon] was officially established in 1657 to further contend with the Norse, and was expanded through war and diplomacy. It has an origin in settlements established by Briton Pioneers and Exiles during the time of Norse control. Through time, it has come to dominate a large part of the continent south of the [St Lawrence].
 
-# Asia
-## Japan
-~~Kublai Khan's first invasion of Japan was a success, leading to Yuan domination of Japan and the end of the Kamakura shogunate. The country was reorganised into a more-centralised, semi-autonomous vassal, with the Emperor of Japan having to use the title "King of Japan".~~ The coast of the Russian Far East and Alaska were colonised Japan, as was part of [the Philippines]. 
-
-## Korea
-Korean commerce and naval power would increase during the Age of Commerce. Korean involvement in the Philippines would develop over the centuries. After Japan had discovered Australia, Korea would also send expeditions. A few colonies would be established in Australia, which would be given independence as Korea turned to isolationism.
-
 # Oceania
-Out of the Japanese and Korean Christians leaving Japan, some ended up establishing settlements around Australia. Over time, these settlements grew. The continent is currently divided between these exiled peoples. The idea of one country spanning the whole continent is not currently popular, but it may be necessary to protect the people against foreign countries.
+The Australian continent is home to Japanese and Manchu exile states. The Japanese state is a loose republic of people descended from Christian exiles from Japan and nearby countries. The Manchu state arose form disgruntled Manchu escaping Mongol rule.
 
 To the east of Australia, a Māori kingdom controls the islands of Aotearoa and Te Waipounamu [North and South Island]. The Māori language is written in Hangul. The kingdom is on the path to modernisation. Will it survive and become a prosperous country?
